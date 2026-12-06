@@ -1,67 +1,53 @@
-# Project One Storyboard | Text-Based Adventure Game
+Project One Storyboard | Text-Based Adventure Game
 
-> Complete the `TODO:` prompts using your own game idea. This file is a graded
-> Project One deliverable and later becomes a reference for Project Two.
+Theme and Storyline
 
-## Theme and Storyline
+Theme:
 
-**Theme:**
+Cyber Heist: The Quantum Vault
 
-TODO: Name and briefly describe your game's theme.
+A futuristic cybersecurity adventure game set inside a high-security research facility.
 
-**Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+Storyline:
 
-## Rooms
+You are a cyber investigator attempting to stop a rogue artificial intelligence called ShadowByte from stealing confidential research data. To disable the AI, you must explore the facility and collect all required security components. After gathering every item, you must enter the AI Core and confront ShadowByte. Entering the AI Core before collecting all items results in defeat.
 
-Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+Rooms
 
-Add more rooms if your design needs them.
+Security Entrance (Start Room)
+Server Room
+Network Operations Center
+Data Archive
+Malware Lab
+Cryptography Center
+Research Wing
+Backup Facility
+AI Core (Villain Room)
 
-## Items
+Items
 
-With the minimum eight-room design, Project One requires at least six items.
-Every room except the start room and villain room must contain one item.
+Firewall Key
+Network Scanner
+Encrypted Drive
+Malware Sample
+Cipher Module
+Research Credentials
+Backup Access Token
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+Villain
 
-If you add rooms beyond the minimum, add an item for every additional room
-except the start room and villain room.
+ShadowByte is a rogue artificial intelligence that has taken control of the Quantum Vault facility. It seeks to steal valuable research data and lock out all human operators. The player must collect all security components needed to shut down ShadowByte before entering the AI Core.
 
-## Villain
 
-TODO: Identify and briefly describe the villain.
+Storyboard and Map Check
 
-## Storyboard and Map Check
+I included eight (8) rooms.
+I included six (6) collectable items.
+The start room has no item.
+The villain room has no item.
+Every room except the start room and villain room contains one item.
+Room, item, and villain names match my map.
+The map allows the player to collect all required items before the villain is encountered.
 
-Before submitting, compare this storyboard with `game_map.drawio`.
-
-* [ ] I included eight (8) rooms.
-* [ ] I included six (6) collectable items.
-* [ ] The start room has no item.
-* [ ] The villain room has no item.
-* [ ] Every room except the start room and villain room contains one item.
-* [ ] Room, item, and villain names match my map.
-* [ ] The map allows the player to collect all required items before the
-  villain is encountered.
-
-## Project Two Handoff
-
-Keep this file after Project One. In Module Seven, use these names and design
-choices when building the final room/item dictionary and player-facing output.
